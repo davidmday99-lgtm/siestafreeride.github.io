@@ -854,6 +854,22 @@ const reports = {
     adviceKicker: "Friday beach plan", adviceTitle: "Enjoy the view from shore today.", advice: "High rip-current risk makes this a day to stay out of the water. Enjoy a beach walk well back from the surf, keep children close and follow lifeguard direction and posted beach flags.",
     rideTitle: "Keep the island loop easy.", ride: "Siesta Free Ride can connect the beach, Village, restaurants and your hotel without another parking search, so Friday stays relaxed from the first stop to the last.",
     source: "Forecast high and low are from the November 27 National Weather Service Siesta Key point forecast; current temperatures and conditions are from National Weather Service KSRQ observations. Gulf water is the November 27 average from 24 available NOAA/NDBC station 42013 readings through 6:35am EST; beach hazards are from the November 27 National Weather Service Tampa Bay surf-zone forecast."
+  },
+  "2026-11-28": {
+    display: "Saturday, November 28, 2026", headline: "Clear Saturday", accent: "with a 73.4°F Gulf average.",
+    intro: "National Weather Service KSRQ observations reached 72.0°F after a 59.0°F low, while NOAA/NDBC station 42013 averaged 73.4°F Gulf water.", high: "72.0°F", low: "59.0°F", water: "73.4°F",
+    outlook: "Recorded National Weather Service KSRQ observations ranged from 59.0°F to 72.0°F under clear to partly cloudy skies. NOAA/NDBC station 42013 measured Gulf water from 72.1°F to 74.5°F, averaging 73.4°F across 48 half-hour readings. Check the National Weather Service Tampa Bay surf-zone forecast, posted beach flags and lifeguard guidance before swimming.",
+    adviceKicker: "Saturday beach plan", adviceTitle: "Use the clear beach window and stay water-aware.", advice: "Bring water and a light layer for the morning, and check posted beach flags and lifeguard guidance before entering the Gulf.",
+    rideTitle: "Keep the island loop easy.", ride: "Siesta Free Ride can connect the beach, Village, restaurants and your hotel without another parking search, so Saturday stays simple from the first stop to the last.",
+    source: "Recorded air temperatures and conditions are from the November 28 National Weather Service KSRQ observations. Gulf water is the November 28 average from 48 NOAA/NDBC station 42013 readings; beach hazards are from the National Weather Service Tampa Bay surf-zone forecast."
+  },
+  "2026-11-29": {
+    display: "Sunday, November 29, 2026", headline: "Cloudy Sunday", accent: "with 73.4°F Gulf water so far.",
+    intro: "Today is in progress: the National Weather Service forecasts a 74°F high and 69°F low; KSRQ last reported 68.0°F with mostly cloudy skies at 9:30am EST, while NOAA/NDBC station 42013 last measured 73.4°F Gulf water at 9:35am EST.", high: "74°F", low: "69°F", water: "73.4°F",
+    outlook: "The National Weather Service Siesta Key point forecast calls for a high near 74°F and a low around 69°F tonight, with scattered rain showers developing. KSRQ has measured 60.1°F to 68.0°F so far; its latest observation was 68.0°F with mostly cloudy skies at 9:30am EST. NOAA/NDBC station 42013 measured Gulf water from 73.4°F to 74.5°F, averaging 73.9°F across 20 available half-hour readings through 9:35am EST. Review the National Weather Service Tampa Bay surf-zone forecast, posted beach flags and lifeguard guidance before swimming.",
+    adviceKicker: "Sunday beach plan", adviceTitle: "Keep a rain option handy.", advice: "Bring a light rain layer and check posted beach flags and lifeguard guidance before entering the Gulf. At the first sound of thunder, leave the water and beach immediately.",
+    rideTitle: "Keep the island loop flexible.", ride: "Siesta Free Ride can connect the beach, Village, restaurants and your hotel without another parking search, so your group can adjust plans if showers develop.",
+    source: "Forecast high and low are from the November 29 National Weather Service Siesta Key point forecast; current temperatures and conditions are from National Weather Service KSRQ observations. Gulf water is the November 29 average from 20 available NOAA/NDBC station 42013 readings through 9:35am EST; beach hazards are from the National Weather Service Tampa Bay surf-zone forecast."
   }
 };
 
