@@ -904,12 +904,28 @@ const reports = {
     source: "Recorded air temperatures and conditions are from the December 3 National Weather Service KSRQ observations. Gulf water is the December 3 average from 48 available NOAA/NDBC station 42013 readings; beach hazards are from the National Weather Service Tampa Bay surf-zone forecast."
   },
   "2026-12-04": {
-    display: "Friday, December 4, 2026", headline: "Foggy Friday", accent: "with 74.1°F Gulf water so far.",
-    intro: "Today is in progress: the National Weather Service forecasts an 82°F high and 72°F low; KSRQ last reported 73.4°F with fog/mist at 6:45am EST, while NOAA/NDBC station 42013 last measured 74.3°F Gulf water at 6:35am EST.", high: "82°F", low: "72°F", water: "74.1°F",
-    outlook: "The National Weather Service Siesta Key point forecast calls for patchy fog then partly sunny skies, a high near 82°F and a low around 72°F tonight. KSRQ has measured 73.0°F to 73.9°F so far; its latest observation was 73.4°F with fog/mist at 6:45am EST. NOAA/NDBC station 42013 measured Gulf water from 73.9°F to 74.3°F, averaging 74.1°F across 14 available half-hour readings through 6:35am EST. Review the National Weather Service Tampa Bay surf-zone forecast, posted beach flags and lifeguard guidance before swimming.",
+    display: "Friday, December 4, 2026", headline: "Foggy Friday", accent: "with a 74.6°F Gulf average.",
+    intro: "National Weather Service KSRQ observations reached 86.0°F after a 73.0°F low, while NOAA/NDBC station 42013 averaged 74.6°F Gulf water.", high: "86.0°F", low: "73.0°F", water: "74.6°F",
+    outlook: "Recorded National Weather Service KSRQ observations ranged from 73.0°F to 86.0°F, with morning fog/mist and clearing skies. NOAA/NDBC station 42013 measured Gulf water from 73.9°F to 75.4°F, averaging 74.6°F across 48 available half-hour readings. Review the National Weather Service Tampa Bay surf-zone forecast, posted beach flags and lifeguard guidance before swimming.",
     adviceKicker: "Friday beach plan", adviceTitle: "Let the fog lift before heading out.", advice: "Give patchy morning fog time to clear, bring water and a light layer, and check posted beach flags and lifeguard guidance before entering the Gulf.",
     rideTitle: "Keep the island loop easy.", ride: "Siesta Free Ride can connect the beach, Village, restaurants and your hotel without another parking search, so your Friday plans stay simple.",
-    source: "Forecast high and low are from the December 4 National Weather Service Siesta Key point forecast; current temperatures and conditions are from National Weather Service KSRQ observations. Gulf water is the December 4 average from 14 available NOAA/NDBC station 42013 readings through 6:35am EST; beach hazards are from the December 4 National Weather Service Tampa Bay surf-zone forecast."
+    source: "Recorded air temperatures and conditions are from the December 4 National Weather Service KSRQ observations. Gulf water is the December 4 average from 48 available NOAA/NDBC station 42013 readings; beach hazards are from the National Weather Service Tampa Bay surf-zone forecast."
+  },
+  "2026-12-05": {
+    display: "Saturday, December 5, 2026", headline: "Clear Saturday", accent: "with a 75.3°F Gulf average.",
+    intro: "National Weather Service KSRQ observations reached 82.4°F after a 73.0°F low, while NOAA/NDBC station 42013 averaged 75.3°F Gulf water.", high: "82.4°F", low: "73.0°F", water: "75.3°F",
+    outlook: "Recorded National Weather Service KSRQ observations ranged from 73.0°F to 82.4°F, with early fog/mist and clearing skies. NOAA/NDBC station 42013 measured Gulf water from 75.0°F to 77.0°F, averaging 75.3°F across 48 available half-hour readings. Review the National Weather Service Tampa Bay surf-zone forecast, posted beach flags and lifeguard guidance before swimming.",
+    adviceKicker: "Saturday beach plan", adviceTitle: "Use the clear beach window and stay water-aware.", advice: "Bring water and a light layer for the morning, and check posted beach flags and lifeguard guidance before entering the Gulf.",
+    rideTitle: "Keep the island loop easy.", ride: "Siesta Free Ride can connect the beach, Village, restaurants and your hotel without another parking search, so Saturday stays simple from the first stop to the last.",
+    source: "Recorded air temperatures and conditions are from the December 5 National Weather Service KSRQ observations. Gulf water is the December 5 average from 48 available NOAA/NDBC station 42013 readings; beach hazards are from the National Weather Service Tampa Bay surf-zone forecast."
+  },
+  "2026-12-06": {
+    display: "Sunday, December 6, 2026", headline: "Sunny Sunday", accent: "with 75.5°F Gulf water so far.",
+    intro: "Today is in progress: the National Weather Service forecasts an 81°F high and 72°F low; KSRQ last reported 80.6°F with clear skies at 4:20pm EST, while NOAA/NDBC station 42013 last measured 75.9°F Gulf water at 3:35pm EST.", high: "81°F", low: "72°F", water: "75.5°F",
+    outlook: "The National Weather Service Siesta Key point forecast calls for sunny skies, a high near 81°F and a low around 72°F tonight. KSRQ has measured 71.1°F to 82.9°F so far; its latest observation was 80.6°F with clear skies at 4:20pm EST. NOAA/NDBC station 42013 measured Gulf water from 75.2°F to 76.1°F, averaging 75.5°F across 32 available half-hour readings through 3:35pm EST. The National Weather Service Tampa Bay surf-zone forecast lists low rip-current risk and surf of 1 foot or less for Siesta Key; follow posted beach flags and lifeguard guidance.",
+    adviceKicker: "Sunday beach plan", adviceTitle: "Use the sunny beach window and stay water-aware.", advice: "Bring water and a light layer for the evening, and check posted beach flags and lifeguard guidance before entering the Gulf.",
+    rideTitle: "Keep the island loop easy.", ride: "Siesta Free Ride can connect the beach, Village, restaurants and your hotel without another parking search, so your Sunday plans stay simple.",
+    source: "Forecast high and low are from the December 6 National Weather Service Siesta Key point forecast; current temperatures and conditions are from National Weather Service KSRQ observations. Gulf water is the December 6 average from 32 available NOAA/NDBC station 42013 readings through 3:35pm EST; beach hazards are from the December 6 National Weather Service Tampa Bay surf-zone forecast."
   }
 };
 
